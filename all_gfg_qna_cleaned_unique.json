@@ -11207,8 +11207,8 @@
         "topic": "gTTS (Google Text-to-Speech)",
         "question": "1. What is gTTS in Python?",
         "answers": [
-            "gTTS is a Python library that provides an interface to Google's Text-to-Speech API, allowing developers to convert text into spoken audio in MP3 format.",
-            "gTTS stands for Google Text-to-Speech and acts as a lightweight wrapper that sends text to Google's speech synthesis service and returns natural-sounding speech."
+            "gTTS stands for Google Text-to-Speech and acts as a lightweight wrapper that sends text to Google's speech synthesis service and returns natural-sounding speech.",
+            "gTTS is a Python library that provides an interface to Google's Text-to-Speech API, allowing developers to convert text into spoken audio in MP3 format."
         ],
         "follow_up": ""
     },
@@ -11259,8 +11259,8 @@
         "topic": "gTTS (Google Text-to-Speech)",
         "question": "5. What are the limitations of gTTS?",
         "answers": [
-            "gTTS cannot customize pitch, speed, or voice tone beyond basic parameters, and it lacks advanced SSML features found in enterprise TTS systems.",
-            "gTTS requires internet, supports limited voice styles, and cannot generate offline speech, making it less suitable for production-grade systems."
+            "gTTS requires internet, supports limited voice styles, and cannot generate offline speech, making it less suitable for production-grade systems.",
+            "gTTS cannot customize pitch, speed, or voice tone beyond basic parameters, and it lacks advanced SSML features found in enterprise TTS systems."
         ],
         "follow_up": ""
     },
@@ -11273,8 +11273,8 @@
         "topic": "gTTS (Google Text-to-Speech)",
         "question": "6. Design a workflow for integrating gTTS into a quiz application.",
         "answers": [
-            "The workflow includes generating audio for each question using gTTS, saving MP3 files, playing them through a media player, capturing user responses, and repeating for all questions.",
-            "A more optimized workflow includes caching generated audio, preloading question audio files, using asynchronous playback, and cleaning temporary files after use."
+            "A more optimized workflow includes caching generated audio, preloading question audio files, using asynchronous playback, and cleaning temporary files after use.",
+            "The workflow includes generating audio for each question using gTTS, saving MP3 files, playing them through a media player, capturing user responses, and repeating for all questions."
         ],
         "follow_up": ""
     },
@@ -11287,8 +11287,8 @@
         "topic": "gTTS (Google Text-to-Speech)",
         "question": "7. What languages does gTTS support?",
         "answers": [
-            "The library supports a wide range of languages and dialects, and the list can be retrieved using gtts.lang.tts_langs().",
-            "gTTS supports dozens of languages including English, Hindi, Spanish, French, German, Nepali, and many more through Google's TTS API."
+            "gTTS supports dozens of languages including English, Hindi, Spanish, French, German, Nepali, and many more through Google's TTS API.",
+            "The library supports a wide range of languages and dialects, and the list can be retrieved using gtts.lang.tts_langs()."
         ],
         "follow_up": ""
     },
@@ -11337,8 +11337,8 @@
         "topic": "gTTS (Google Text-to-Speech)",
         "question": "11. How can you play a gTTS-generated MP3 file in Python?",
         "answers": [
-            "On Linux, you can use system commands like mpg123 or ffplay to play the MP3 file.",
-            "You can use libraries like playsound, pygame, or pydub to play the generated MP3 file."
+            "You can use libraries like playsound, pygame, or pydub to play the generated MP3 file.",
+            "On Linux, you can use system commands like mpg123 or ffplay to play the MP3 file."
         ],
         "follow_up": ""
     },
@@ -11555,8 +11555,8 @@
         "topic": "gTTS (Google Text-to-Speech)",
         "question": "29. Can gTTS be used inside a web application?",
         "answers": [
-            "Yes, gTTS can be integrated into web applications to generate speech dynamically, provided the server has internet access.",
-            "It is commonly used in Flask and Django apps to generate audio responses for chatbots or accessibility features."
+            "It is commonly used in Flask and Django apps to generate audio responses for chatbots or accessibility features.",
+            "Yes, gTTS can be integrated into web applications to generate speech dynamically, provided the server has internet access."
         ],
         "follow_up": ""
     },
@@ -11653,8 +11653,8 @@
         "topic": "gTTS (Google Text-to-Speech)",
         "question": "37. What is the difference between gTTS and pyttsx3?",
         "answers": [
-            "gTTS produces more natural-sounding speech, whereas pyttsx3 offers more control over voice parameters like rate and volume.",
-            "gTTS is cloud-based and requires internet, while pyttsx3 is offline and uses system voices."
+            "gTTS is cloud-based and requires internet, while pyttsx3 is offline and uses system voices.",
+            "gTTS produces more natural-sounding speech, whereas pyttsx3 offers more control over voice parameters like rate and volume."
         ],
         "follow_up": ""
     },
@@ -11871,8 +11871,8 @@
         "topic": "gTTS (Google Text-to-Speech)",
         "question": "55. What is the difference between gTTS and Google Cloud Text-to-Speech API?",
         "answers": [
-            "gTTS is a lightweight wrapper around Google Translate TTS, while Google Cloud TTS is a paid service offering advanced voices and SSML support.",
-            "Google Cloud TTS supports neural voices, pitch control, and offline caching, whereas gTTS is simpler and free but limited."
+            "Google Cloud TTS supports neural voices, pitch control, and offline caching, whereas gTTS is simpler and free but limited.",
+            "gTTS is a lightweight wrapper around Google Translate TTS, while Google Cloud TTS is a paid service offering advanced voices and SSML support."
         ],
         "follow_up": ""
     },
@@ -12485,8 +12485,8 @@
         "topic": "JSON",
         "question": "5. What is the difference between JSON and XML?",
         "answers": [
-            "XML supports schemas, namespaces, and mixed content, while JSON focuses on structured data with minimal syntax.",
-            "JSON is simpler, more compact, and easier to parse than XML, which uses verbose tags and supports attributes."
+            "JSON is simpler, more compact, and easier to parse than XML, which uses verbose tags and supports attributes.",
+            "XML supports schemas, namespaces, and mixed content, while JSON focuses on structured data with minimal syntax."
         ],
         "follow_up": ""
     },
