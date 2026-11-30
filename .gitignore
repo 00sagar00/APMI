@@ -1,0 +1,32 @@
+.idea/
+.venv/
+venv/
+**/.idea/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.ipynb_checkpoints/
+*.py[cod]
+*.log
+*.tmp
+
+# Local recordings, generated reports, and diagnostics
+uploads/
+application/uploads/
+logs/
+application/logs/
+reports/
+application/reports/
+static/audio/
+static/reports/
+static/spectrograms/
+application/static/audio/
+application/static/reports/
+application/static/spectrograms/
+
+# Question corpus and FAISS indexes are excluded pending redistribution rights
+application/training_data/
+application/models/indices/
+
+# Notebook contains embedded recordings and local filesystem paths
+real_test.ipynb

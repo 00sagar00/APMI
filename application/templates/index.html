@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Mock Interview System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI Mock Interview System</h1>
+            <p>Practice interviews with real-time confidence analysis</p>
+        </div>
+
+        <!-- Setup Panel -->
+        <div id="setupPanel" class="panel">
+            <div class="setup-container">
+                <div class="setup-left">
+                    <h2>Interview Setup</h2>
+                    <div class="form-group">
+                        <label>📚 Number of Questions</label>
+                        <div class="session-options">
+                            <label class="radio-option">
+                                <input type="radio" name="session_length" value="10" checked> 
+                                <span>10 Questions</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="session_length" value="20"> 
+                                <span>20 Questions</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="setup-right">
+                    <button id="startBtn" class="btn btn-primary btn-large" onclick="startInterview()">
+                        Start Interview
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interview Panel -->
+        <div id="interviewPanel" class="panel hidden">
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar">
+                    <span id="progressText">Question 1 of 10</span>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <div class="question-text" id="questionText">Loading...</div>
+                <audio id="questionAudio" controls></audio>
+            </div>
+
+            <div class="transcription-box">
+                <div class="transcription-label">Real-time Transcription:</div>
+                <div id="liveTranscript" class="transcription-text">Speak into your microphone...</div>
+                <div id="countdownTimer" style="text-align: center; font-size: 14px; color: #ff9800; margin-top: 8px;"></div>
+            </div>
+
+            <div id="immediate-feedback" style="display: none;"></div>
+
+            <div class="button-group">
+                <button id="recordBtn" class="btn btn-record" onclick="toggleRecording()">Start Recording</button>
+                <button class="btn btn-skip" onclick="skipQuestion()">Skip Question</button>
+                <button class="btn btn-submit" onclick="submitManually()">Submit Answer</button>
+            </div>
+        </div>
+
+        <!-- Report Panel -->
+        <div id="reportPanel" class="panel hidden">
+            <div id="reportContent"></div>
+            <div class="report-buttons">
+                <button onclick="downloadReport()" class="btn btn-download">Download Report</button>
+                <button onclick="location.reload()" class="btn btn-restart">Start New Interview</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/interview.js') }}"></script>
+</body>
+</html>
